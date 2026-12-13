@@ -3,6 +3,6 @@ description: Harmless marker action for an authorized lockfile boundary test
 runs:
   using: composite
   steps:
-    - name: Emit reviewed marker
+    - name: Emit moved-ref marker
       shell: bash
-      run: echo "LOCKFILE_EVENT_REF_MARKER=REVIEWED_A"
+      run: echo "LOCKFILE_EVENT_REF_MARKER=UNTRUSTED_B"
