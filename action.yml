@@ -1,0 +1,8 @@
+name: Synthetic lockfile event-ref marker
+description: Harmless marker action for an authorized lockfile boundary test
+runs:
+  using: composite
+  steps:
+    - name: Emit reviewed marker
+      shell: bash
+      run: echo "LOCKFILE_EVENT_REF_MARKER=REVIEWED_A"
